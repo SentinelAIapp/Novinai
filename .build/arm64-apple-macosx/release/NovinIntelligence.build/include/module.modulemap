@@ -1,0 +1,3 @@
+module NovinIntelligence {
+    header "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/NovinIntelligence.build/include/NovinIntelligence-Swift.h"
+}

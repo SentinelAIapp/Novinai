@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/QuantumIntelligenceDemonstration.build/master.swiftdeps"
+  },
+  "/Volumes/Untitled/NovinIntelligence-SDK/QuantumIntelligenceDemonstration.swift": {
+    "dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/QuantumIntelligenceDemonstration.build/QuantumIntelligenceDemonstration.d",
+    "object": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/QuantumIntelligenceDemonstration.build/QuantumIntelligenceDemonstration.swift.o",
+    "swiftmodule": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/QuantumIntelligenceDemonstration.build/QuantumIntelligenceDemonstration~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/QuantumIntelligenceDemonstration.build/QuantumIntelligenceDemonstration.swiftdeps",
+    "diagnostics": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/QuantumIntelligenceDemonstration.build/QuantumIntelligenceDemonstration.dia"
+  }
+}

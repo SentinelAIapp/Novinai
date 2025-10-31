@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/ThoughtProcessAnalysis.build/master.swiftdeps"
+  },
+  "/Volumes/Untitled/NovinIntelligence-SDK/ThoughtProcessAnalysis.swift": {
+    "dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/ThoughtProcessAnalysis.build/ThoughtProcessAnalysis.d",
+    "object": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/ThoughtProcessAnalysis.build/ThoughtProcessAnalysis.swift.o",
+    "swiftmodule": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/ThoughtProcessAnalysis.build/ThoughtProcessAnalysis~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/ThoughtProcessAnalysis.build/ThoughtProcessAnalysis.swiftdeps",
+    "diagnostics": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/ThoughtProcessAnalysis.build/ThoughtProcessAnalysis.dia"
+  }
+}

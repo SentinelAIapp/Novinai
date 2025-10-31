@@ -1,0 +1,13 @@
+{
+  "": {
+    "dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/GuardianTeaser.build/GuardianTeaser.d",
+    "object": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/GuardianTeaser.build/GuardianTeaser.o",
+    "swift-dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/GuardianTeaser.build/master.swiftdeps"
+  },
+  "/Volumes/Untitled/NovinIntelligence-SDK/NovinIntelligence/GuardianTeaser.swift": {
+    "object": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/GuardianTeaser.build/GuardianTeaser.swift.o",
+    "swiftmodule": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/GuardianTeaser.build/GuardianTeaser~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/GuardianTeaser.build/GuardianTeaser.swiftdeps",
+    "diagnostics": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/GuardianTeaser.build/GuardianTeaser.dia"
+  }
+}

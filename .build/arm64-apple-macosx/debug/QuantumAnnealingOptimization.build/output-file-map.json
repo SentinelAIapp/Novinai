@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/QuantumAnnealingOptimization.build/master.swiftdeps"
+  },
+  "/Volumes/Untitled/NovinIntelligence-SDK/QuantumAnnealingOptimization.swift": {
+    "dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/QuantumAnnealingOptimization.build/QuantumAnnealingOptimization.d",
+    "object": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/QuantumAnnealingOptimization.build/QuantumAnnealingOptimization.swift.o",
+    "swiftmodule": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/QuantumAnnealingOptimization.build/QuantumAnnealingOptimization~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/QuantumAnnealingOptimization.build/QuantumAnnealingOptimization.swiftdeps",
+    "diagnostics": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/QuantumAnnealingOptimization.build/QuantumAnnealingOptimization.dia"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "": {
+    "dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/NovinIntelligenceTests.build/NovinIntelligenceTests.d",
+    "object": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/NovinIntelligenceTests.build/NovinIntelligenceTests.o",
+    "swift-dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/NovinIntelligenceTests.build/master.swiftdeps"
+  },
+  "/Volumes/Untitled/NovinIntelligence-SDK/NovinIntelligence/Tests/NovinIntelligenceSDKTests.swift": {
+    "object": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/NovinIntelligenceTests.build/NovinIntelligenceSDKTests.swift.o",
+    "swiftmodule": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/NovinIntelligenceTests.build/NovinIntelligenceSDKTests~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/NovinIntelligenceTests.build/NovinIntelligenceSDKTests.swiftdeps",
+    "diagnostics": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/NovinIntelligenceTests.build/NovinIntelligenceSDKTests.dia"
+  },
+  "/Volumes/Untitled/NovinIntelligence-SDK/NovinIntelligence/Tests/ScenarioRunner/Runner.swift": {
+    "object": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/NovinIntelligenceTests.build/Runner.swift.o",
+    "swiftmodule": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/NovinIntelligenceTests.build/Runner~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/NovinIntelligenceTests.build/Runner.swiftdeps",
+    "diagnostics": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/NovinIntelligenceTests.build/Runner.dia"
+  }
+}

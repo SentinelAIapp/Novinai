@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/QuantumSuperpositionTesting.build/master.swiftdeps"
+  },
+  "/Volumes/Untitled/NovinIntelligence-SDK/QuantumSuperpositionTesting.swift": {
+    "dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/QuantumSuperpositionTesting.build/QuantumSuperpositionTesting.d",
+    "object": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/QuantumSuperpositionTesting.build/QuantumSuperpositionTesting.swift.o",
+    "swiftmodule": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/QuantumSuperpositionTesting.build/QuantumSuperpositionTesting~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/QuantumSuperpositionTesting.build/QuantumSuperpositionTesting.swiftdeps",
+    "diagnostics": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/QuantumSuperpositionTesting.build/QuantumSuperpositionTesting.dia"
+  }
+}

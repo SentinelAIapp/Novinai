@@ -1,0 +1,104 @@
+=== resident_valid_entry_daytime ===
+Threat: low
+Score: 0.200  Confidence: 0.95
+Summary: I detected some routine activity that looks normal.
+
+**What I detected:** resident activity - normal operation around the perimeter of your property.
+
+**Why this matters:** the activity pattern doesn't match typical usage. That's why I've classified this as a low priority alert.
+
+**How certain I am:** I'm quite confident (95%) about this assessment.
+
+**What you should do:** No action needed. This looks like normal activity.
+
+=== home_entry_burst_front_door ===
+Threat: standard
+Score: 0.450  Confidence: 0.55
+Summary: I detected some activity on your property that I wanted to let you know about.
+
+**What I detected:** suspicious behavior - an unknown person exhibiting concerning patterns around the perimeter of your property.
+
+**Why this matters:** the activity pattern doesn't match typical usage. That's why I've classified this as a standard priority alert.
+
+**How certain I am:** I'm moderately confident (55%) about this. There's about a 45% chance this could be something normal, like a family member, delivery person, or sensor misreading.
+
+**What you should do:** No immediate action needed, but check your footage when convenient to confirm what this was.
+
+=== home_entry_burst_front_window ===
+Threat: standard
+Score: 0.450  Confidence: 0.90
+Summary: I detected some activity on your property that I wanted to let you know about.
+
+**What I detected:** suspicious behavior - an unknown person exhibiting concerning patterns around the perimeter of your property.
+
+**Why this matters:** the activity pattern doesn't match typical usage. That's why I've classified this as a standard priority alert.
+
+**How certain I am:** I'm quite confident (90%) about this assessment.
+
+**What you should do:** No immediate action needed, but check your footage when convenient to confirm what this was.
+
+=== public_space_passing_by ===
+Threat: elevated
+Score: 1.000  Confidence: 0.90
+Summary: I noticed something that needs your attention. During daytime hours, I detected activity on your property that seems unusual.
+
+**What I detected:** suspicious behavior - an unknown person exhibiting concerning patterns.
+
+**Why this matters:** your property is in 'away' mode, so no one should be there, I didn't detect a recognized entry method being used, the behavior pattern suggests someone unfamiliar with the property. That's why I've classified this as a elevated priority alert.
+
+**How certain I am:** I'm quite confident (90%) about this assessment.
+
+**What you should do:** I'd suggest reviewing your camera footage or remotely checking your property. If you don't recognize the activity, consider contacting local security.
+
+=== interior_unknown_motion ===
+Threat: elevated
+Score: 1.000  Confidence: 0.90
+Summary: I noticed something that needs your attention. During daytime hours, I detected activity on your property that seems unusual.
+
+**What I detected:** suspicious behavior - an unknown person exhibiting concerning patterns inside your property.
+
+**Why this matters:** your property is in 'away' mode, so no one should be there, someone accessed the interior of your property, I didn't detect a recognized entry method being used, the behavior pattern suggests someone unfamiliar with the property. That's why I've classified this as a elevated priority alert.
+
+**How certain I am:** I'm quite confident (90%) about this assessment.
+
+**What you should do:** I'd suggest reviewing your camera footage or remotely checking your property. If you don't recognize the activity, consider contacting local security.
+
+=== forced_entry_breach ===
+Threat: elevated
+Score: 1.000  Confidence: 0.90
+Summary: I noticed something that needs your attention. During daytime hours, I detected activity on your property that seems unusual.
+
+**What I detected:** suspicious behavior - an unknown person exhibiting concerning patterns inside your property, moving through 2 different areas.
+
+**Why this matters:** I detected forced entry indicators, your property is in 'away' mode, so no one should be there, someone accessed the interior of your property, movement across 2 different zones suggests exploration, I didn't detect a recognized entry method being used, the behavior pattern suggests someone unfamiliar with the property. That's why I've classified this as a elevated priority alert.
+
+**How certain I am:** I'm quite confident (90%) about this assessment.
+
+**What you should do:** I'd suggest reviewing your camera footage or remotely checking your property. If you don't recognize the activity, consider contacting local security.
+
+=== package_delivery_daytime ===
+Threat: critical
+Score: 1.000  Confidence: 0.92
+Summary: I need to alert you to something serious. Just now, I detected multiple signs that suggest someone may have forcibly entered your property.
+
+**What I detected:** signs of forced entry - immediate security concern around the perimeter of your property.
+
+**Why this matters:** this occurred during daytime, but the pattern still seems unusual, I didn't detect a recognized entry method being used. That's why I've classified this as a critical priority alert.
+
+**How certain I am:** I'm quite confident (92%) about this assessment.
+
+**What you should do:** Given the severity, I recommend contacting authorities immediately (911). If you're on the property, secure yourself first. I've captured this activity - check your camera footage to verify what's happening.
+
+=== pet_environmental_motion ===
+Threat: critical
+Score: 1.000  Confidence: 0.92
+Summary: I need to alert you to something serious. Just now, I detected multiple signs that suggest someone may have forcibly entered your property.
+
+**What I detected:** signs of forced entry - immediate security concern inside your property.
+
+**Why this matters:** this occurred during daytime, but the pattern still seems unusual, someone accessed the interior of your property, I didn't detect a recognized entry method being used. That's why I've classified this as a critical priority alert.
+
+**How certain I am:** I'm quite confident (92%) about this assessment.
+
+**What you should do:** Given the severity, I recommend contacting authorities immediately (911). If you're on the property, secure yourself first. I've captured this activity - check your camera footage to verify what's happening.
+

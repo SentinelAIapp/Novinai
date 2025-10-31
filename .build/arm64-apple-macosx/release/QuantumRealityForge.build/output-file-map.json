@@ -1,0 +1,13 @@
+{
+  "": {
+    "dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/QuantumRealityForge.build/QuantumRealityForge.d",
+    "object": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/QuantumRealityForge.build/QuantumRealityForge.o",
+    "swift-dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/QuantumRealityForge.build/master.swiftdeps"
+  },
+  "/Volumes/Untitled/NovinIntelligence-SDK/QuantumRealityForge.swift": {
+    "object": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/QuantumRealityForge.build/QuantumRealityForge.swift.o",
+    "swiftmodule": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/QuantumRealityForge.build/QuantumRealityForge~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/QuantumRealityForge.build/QuantumRealityForge.swiftdeps",
+    "diagnostics": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/QuantumRealityForge.build/QuantumRealityForge.dia"
+  }
+}

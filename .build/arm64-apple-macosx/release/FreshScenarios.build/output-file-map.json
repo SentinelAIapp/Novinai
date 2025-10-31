@@ -1,0 +1,13 @@
+{
+  "": {
+    "dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/FreshScenarios.build/FreshScenarios.d",
+    "object": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/FreshScenarios.build/FreshScenarios.o",
+    "swift-dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/FreshScenarios.build/master.swiftdeps"
+  },
+  "/Volumes/Untitled/NovinIntelligence-SDK/FreshScenarios.swift": {
+    "object": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/FreshScenarios.build/FreshScenarios.swift.o",
+    "swiftmodule": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/FreshScenarios.build/FreshScenarios~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/FreshScenarios.build/FreshScenarios.swiftdeps",
+    "diagnostics": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/FreshScenarios.build/FreshScenarios.dia"
+  }
+}

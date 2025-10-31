@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/QuantumEntanglementTesting.build/master.swiftdeps"
+  },
+  "/Volumes/Untitled/NovinIntelligence-SDK/QuantumEntanglementTesting.swift": {
+    "dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/QuantumEntanglementTesting.build/QuantumEntanglementTesting.d",
+    "object": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/QuantumEntanglementTesting.build/QuantumEntanglementTesting.swift.o",
+    "swiftmodule": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/QuantumEntanglementTesting.build/QuantumEntanglementTesting~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/QuantumEntanglementTesting.build/QuantumEntanglementTesting.swiftdeps",
+    "diagnostics": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/QuantumEntanglementTesting.build/QuantumEntanglementTesting.dia"
+  }
+}

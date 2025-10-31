@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/NovinAdaptiveSDKPackageTests.build/master.swiftdeps"
+  },
+  "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/NovinAdaptiveSDKPackageTests.derived/runner.swift": {
+    "dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/NovinAdaptiveSDKPackageTests.build/runner.d",
+    "object": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/NovinAdaptiveSDKPackageTests.build/runner.swift.o",
+    "swiftmodule": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/NovinAdaptiveSDKPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/NovinAdaptiveSDKPackageTests.build/runner.swiftdeps",
+    "diagnostics": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/debug/NovinAdaptiveSDKPackageTests.build/runner.dia"
+  }
+}

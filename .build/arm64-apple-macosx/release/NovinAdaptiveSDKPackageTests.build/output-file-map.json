@@ -1,0 +1,13 @@
+{
+  "": {
+    "dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/NovinAdaptiveSDKPackageTests.build/NovinAdaptiveSDKPackageTests.d",
+    "object": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/NovinAdaptiveSDKPackageTests.build/NovinAdaptiveSDKPackageTests.o",
+    "swift-dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/NovinAdaptiveSDKPackageTests.build/master.swiftdeps"
+  },
+  "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/NovinAdaptiveSDKPackageTests.derived/runner.swift": {
+    "object": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/NovinAdaptiveSDKPackageTests.build/runner.swift.o",
+    "swiftmodule": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/NovinAdaptiveSDKPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/NovinAdaptiveSDKPackageTests.build/runner.swiftdeps",
+    "diagnostics": "/Volumes/Untitled/NovinIntelligence-SDK/.build/arm64-apple-macosx/release/NovinAdaptiveSDKPackageTests.build/runner.dia"
+  }
+}
